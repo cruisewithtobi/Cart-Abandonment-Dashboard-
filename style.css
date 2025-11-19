@@ -1,0 +1,382 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.dashboard {
+  width: 100%;
+  height: 100vh;
+  background: #f5f7fb;
+  color: #222;
+  display: flex;
+  flex-direction: row;
+}
+
+/* Side Bar */
+
+.sidebar {
+  width: 30%;
+  height: 100vh;
+  background: #1a2238;
+  color: #fff;
+  border-right: 1px solid #ddd;
+  padding: 1.5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 3rem;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.25rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #c9ff70;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+/* MAIN SECTION */
+.main-section {
+  width: 70%;
+  height: 100vh;
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow-y: auto;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search {
+  width: 55%;
+  height: auto;
+  padding: 0.5rem 1.15rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+  outline: none;
+  order: 1;
+}
+
+.top-date {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.2rem;
+  font-weight: 500;
+  order: 2;
+}
+
+/* WELCOME */
+
+.welcome {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+}
+
+.welcome h1 {
+  font-size: clamp(1.25rem, 1.5svw + 0.5rem, 2.5rem);
+}
+
+.welcome p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* CARDS */
+
+.card-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.card {
+  width: 23%;
+  background: #fff;
+  padding: 1.25rem;
+  border-radius: 0.85rem;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.card span {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #4569d4;
+}
+
+/* Results */
+
+.results {
+  width: 100%;
+  height: auto;
+  background: #fff;
+  padding: 1.25rem;
+  border-radius: 0.85rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.5rem;
+}
+
+.results h1 {
+  font-size: clamp(1rem, 1.5svw + 0.5rem, 2.5rem);
+}
+
+.result-content {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.result-header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  padding: 0.95rem 0.85rem;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+  font-weight: 600;
+  background: #f0f0f0;
+  border-radius: 0.45rem;
+}
+
+.heading {
+  width: 140px;
+  height: auto;
+}
+
+.row-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+}
+
+.result-row {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  padding: 0.95rem 0.85rem;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+  font-weight: 500;
+  border-radius: 0.45rem;
+}
+
+.name,
+.prod,
+.value,
+.mail,
+.date {
+  width: 140px;
+  height: auto;
+}
+
+.result-row:last-child {
+  border-bottom: none;
+}
+
+/* SUMMARY */
+.summary {
+  background: #fff;
+  padding: 1.25rem;
+  border-radius: 0.85rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.summary h1 {
+  font-size: clamp(1rem, 1.5svw + 0.5rem, 2.5rem);
+}
+
+.summary p {
+  line-height: 1.6;
+  color: #555;
+}
+
+@media screen and (max-width: 1140px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    background: #1a2238;
+    color: #fff;
+    border-right: 1px solid #ddd;
+    padding: 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+    font-size: 2rem;
+  }
+
+  .main-section {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    background: #1a2238;
+    color: #fff;
+    border-right: 1px solid #ddd;
+    padding: 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .top-bar {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: end;
+    row-gap: 1rem;
+  }
+
+  .search {
+    width: 100%;
+    height: auto;
+    padding: 0.5rem 1.15rem;
+    border: 1px solid #ccc;
+    border-radius: 0.25rem;
+    outline: none;
+    order: 2;
+  }
+
+  .top-date {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.2rem;
+    font-weight: 500;
+    order: 1;
+  }
+
+  .card-section {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .card {
+    width: 47.5%;
+    background: #fff;
+    padding: 1.25rem;
+    border-radius: 0.85rem;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+  }
+
+  .result-header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    padding: 0.95rem 0.35rem;
+    border-bottom: 1px solid #eee;
+    align-items: center;
+    font-weight: 600;
+    background: #f0f0f0;
+    border-radius: 0.45rem;
+  }
+
+  .heading {
+    width: 125px;
+    height: auto;
+  }
+
+  .row-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.35rem;
+  }
+
+  .result-row {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    padding: 0.95rem 0.35rem;
+    border-bottom: 1px solid #eee;
+    align-items: center;
+    font-weight: 500;
+    border-radius: 0.45rem;
+  }
+
+  .sub,
+  .grade,
+  .remark {
+    width: 230px;
+    height: auto;
+  }
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cart</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="dashboard">
+      <div class="sidebar">
+        <h1>Shoppyy</h1>
+        <div class="nav-links">
+          <a href="#">Dashboard</a>
+          <a href="#">Customers</a>
+          <a href="#">Abandoned Carts</a>
+          <a href="#">Recovery Emails</a>
+          <a href="#">Reports</a>
+          <a href="#">Settings</a>
+        </div>
+        <div class="hamburger">
+          <span class="material-symbols-outlined"> menu </span>
+        </div>
+      </div>
+
+      <div class="main-section">
+        <div class="top-bar">
+          <input type="text" placeholder="Search here..." class="search" />
+          <div class="top-date">
+            <p><span class="date">19th Oct, 2025</span></p>
+          </div>
+        </div>
+
+        <div class="welcome">
+          <h1>Welcome back, Alex</h1>
+          <p>Here is your cart abandonment overview.</p>
+        </div>
+
+        <div class="card-section">
+          <div class="card">
+            <p>Total Abandoned Carts</p>
+            <p><span>120</span></p>
+          </div>
+          <div class="card">
+            <p>
+              Recovered <br />
+              Carts
+            </p>
+            <p><span>85</span></p>
+          </div>
+          <div class="card">
+            <p>Recovery <br />Rate</p>
+            <p><span>70%</span></p>
+          </div>
+          <div class="card">
+            <p>Pending Follow-ups</p>
+            <p><span>35</span></p>
+          </div>
+        </div>
+
+        <div class="results">
+          <h1>Abandoned Carts Overview</h1>
+
+          <div class="result-content">
+            <div class="result-header">
+              <p class="heading">Customer Name</p>
+              <p class="heading">Products Left</p>
+              <p class="heading">Cart Value ($)</p>
+              <p class="heading">Email Status</p>
+              <p class="heading">Date Abandoned</p>
+            </div>
+
+            <div class="row-container">
+              <div class="result-row">
+                <span class="name">Jane Doe</span
+                ><span class="prod">2 Items</span
+                ><span class="value">150</span> <span class="mail">Sent</span
+                ><span class="date">18 Oct</span>
+              </div>
+
+              <div class="result-row">
+                <span class="name">Michael Lee</span
+                ><span class="prod">1 Item</span><span class="value">75</span>
+                <span class="mail">Opened</span><span class="date">18 Oct</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary">
+          <h1>Insights</h1>
+          <p>
+            Recovery emails show a 70% success rate this week. Focus on pending
+            follow-ups to increase conversions further.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
